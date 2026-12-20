@@ -1,0 +1,6 @@
+{
+  "name": "homade",
+  "description": "Community-first peer-to-peer short-term housing for Nigerian university students and alumni.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

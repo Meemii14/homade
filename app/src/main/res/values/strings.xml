@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">homade</string>
+    <string name="hero_headline">Return to where you grew.\nRent a home. Find an alum.</string>
+    <string name="hero_subtitle">homade connects university students needing short-term accommodation with alumni who have space to share, honoring shared university heritage.</string>
+    <string name="search_placeholder">Search by University or City (e.g., Unilag, Ibadan)</string>
+    <string name="host_banner_title">HOST STUDENTS: Pay it forward and earn.</string>
+    <string name="host_cta">HOST</string>
+    <string name="nav_explore">EXPLORE</string>
+    <string name="nav_messages">MESSAGES</string>
+    <string name="nav_my_homes">MY HOMES</string>
+    <string name="nav_wishlist">WISHLIST</string>
+    <string name="nav_profile">PROFILE</string>
+    <string name="return_home_cta">Return Home</string>
+    <string name="cd_brand_logo">homade logo</string>
+    <string name="cd_wishlist_toggle">Toggle wishlist</string>
+    <string name="cd_filter_faculty">Filter by faculty</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_add_photo">Pick listing photo</string>
+    <string name="cd_verified_badge">University verified badge</string>
+</resources>

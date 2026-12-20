@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="midnight_bg">#0D0D0D</color>
+    <color name="charcoal_surface">#1E1E1E</color>
+    <color name="elevated_border">#2A2A2A</color>
+    <color name="scholar_gold">#FFD700</color>
+    <color name="campus_mint">#3D9B7A</color>
+    <color name="campus_mint_light">#7EC8A9</color>
+    <color name="primary_text">#E0E0E0</color>
+    <color name="secondary_text">#A0A0A0</color>
+</resources>
